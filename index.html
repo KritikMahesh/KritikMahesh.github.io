@@ -11,7 +11,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
 <script>/* phone status bar follows the site theme */(function(){var r=document.documentElement,m=document.querySelector('meta[name=theme-color]'),q=matchMedia('(prefers-color-scheme:dark)');function s(){m.content=(r.dataset.theme||(q.matches?'dark':'light'))==='dark'?'#090A16':'#F5F4FC'}new MutationObserver(s).observe(r,{attributes:true,attributeFilter:['data-theme']});q.addEventListener('change',s);s()})()</script>
-<style>[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
+<style>[hidden]{display:none!important}/* installed app only: no browser pull-to-refresh */@media (display-mode:standalone){html,body{overscroll-behavior-y:contain}}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
 <title>KMK Originals</title>
 <meta name="description" content="KMK Originals by Kritik Mahesh Kumar: my career as an AI engineer in Dubai, told as a streaming service.">
 <link rel="canonical" href="https://kritikmahesh.github.io/">
